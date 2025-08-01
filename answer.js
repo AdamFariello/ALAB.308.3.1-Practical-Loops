@@ -53,6 +53,7 @@ for (const c of testString) {
 		s += c
 	}
 }
-for (row of rows ) {
-	console.log(row)
-}
+row.push(s)
+rows.push(row)
+
+console.log(rows)
