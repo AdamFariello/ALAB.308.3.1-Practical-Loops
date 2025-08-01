@@ -15,11 +15,11 @@ function fizzBuzz() {
 
 	}
 }
-fizzBuzz()
+//fizzBuzz()
 
 
 function isPrime(i) {
-	for (int j = i-1; j > 1; j--) {
+	for (let j = i-1; j > 1; j--) {
 		if (i % j === 0) {
 			return false
 		}
@@ -28,8 +28,8 @@ function isPrime(i) {
 }
 function primeTime(x) {
 	if (x < 1) return x
-	for (int i = x + 1; true; i++) {
+	for (let i = x + 1; true; i++) {
 		if (isPrime(i)) return i
 	}
 }
-primeTime(4)
+console.log(primeTime(2477))
