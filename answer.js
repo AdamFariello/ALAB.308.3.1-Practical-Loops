@@ -49,5 +49,10 @@ for (const c of testString) {
 		rows.push(row)
 		row = []
 		s = ""
-	} 
+	} else {
+		s += c
+	}
+}
+for (row of rows ) {
+	console.log(row)
 }
