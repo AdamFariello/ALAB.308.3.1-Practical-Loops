@@ -34,7 +34,7 @@ function primeTime(x) {
 		if (isPrime(i)) return i
 	}
 }
-console.log("Part 2")
+console.log("\nPart 2")
 console.log(primeTime(2477))
 
 
@@ -60,5 +60,5 @@ for (const c of testString) {
 row.push(s)
 rows.push(row)
 
-console.log("Part 3")
+console.log("\nPart 3")
 console.log(rows)
