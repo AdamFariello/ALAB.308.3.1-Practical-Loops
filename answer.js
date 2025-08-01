@@ -16,3 +16,20 @@ function fizzBuzz() {
 	}
 }
 fizzBuzz()
+
+
+function isPrime(i) {
+	for (int j = i-1; j > 1; j--) {
+		if (i % j === 0) {
+			return false
+		}
+	}
+	return true
+}
+function primeTime(x) {
+	if (x < 1) return x
+	for (int i = x + 1; true; i++) {
+		if (isPrime(i)) return i
+	}
+}
+primeTime(4)
