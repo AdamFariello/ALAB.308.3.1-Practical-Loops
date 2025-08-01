@@ -14,7 +14,9 @@ function fizzBuzz() {
 
 	}
 }
-//fizzBuzz()
+console.log("Part 1")
+fizzBuzz()
+
 
 
 //Part 2: Primetime
@@ -32,7 +34,9 @@ function primeTime(x) {
 		if (isPrime(i)) return i
 	}
 }
+console.log("Part 2")
 console.log(primeTime(2477))
+
 
 
 //Part 3: Feeling Loopy
@@ -56,4 +60,5 @@ for (const c of testString) {
 row.push(s)
 rows.push(row)
 
+console.log("Part 3")
 console.log(rows)
